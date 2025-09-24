@@ -1,46 +1,58 @@
-# Getting Started with Create React App
+# Frontend Technical Interview
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Welcome to the frontend technical interview! This project is designed to simulate a real-world development scenario. Your task is to fix a series of failing tests in a React application.
 
-## Available Scripts
+## About the Application
 
-In the project directory, you can run:
+This application is a simple user activity dashboard. It's designed to be a small, self-contained project for a frontend coding challenge.
 
-### `npm start`
+**What it does:**
+The application fetches and displays a list of user activities from a mock data source.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+**Features:**
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- **Activity Feed:** Shows a real-time feed of user actions, such as logins, profile updates, and comments.
+- **User Profile:** Displays information about the current user.
+- **Summary View:** Provides a high-level summary of the activity.
+- **Filtering:** Allows users to filter the activity feed based on different criteria.
 
-### `npm test`
+**Intended Purpose:**
+The primary purpose of this application is to serve as the basis for a technical interview. It contains several intentional bugs that the candidate is expected to find and fix by making the provided test suite pass.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Instructions
 
-### `npm run build`
+### 1. Install Dependencies
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+First, install the necessary Node.js dependencies.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm install
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 2. Start the Application
 
-### `npm run eject`
+Next, start the development server to see the application in your browser.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+```bash
+npm start
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The application will be available at [http://localhost:3000](http://localhost:3000).
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### 3. Run the Test Suite
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Your goal is to make all the failing tests pass. To run the tests, use the following command:
 
-## Learn More
+```bash
+npm test
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+This will start the test runner in watch mode. You can press `a` to run all tests.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## The Tasks
+
+The test suite contains 12 failing tests, each corresponding to a specific task. The tasks are designed to cover a range of frontend development skills, from basic event handling to more complex architectural refactoring.
+
+You are encouraged to use any tools you would normally use, including Google, Stack Overflow, and AI assistants. The focus is on your problem-solving process, not memorization.
+
+Good luck!
