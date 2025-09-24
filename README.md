@@ -47,7 +47,12 @@ Your goal is to make all the failing tests pass. To run the tests, use the follo
 npm test
 ```
 
-This will start the test runner in watch mode. You can press `a` to run all tests.
+This will start the test runner in an interactive watch mode. By default, it only runs tests related to files changed since the last commit.
+
+**To run all tests, you can either:**
+
+- Press `a` in the watch mode terminal.
+- Run `npm test -- --watchAll` to run all tests directly.
 
 ## The Tasks
 
